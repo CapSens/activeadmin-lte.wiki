@@ -132,7 +132,8 @@ panel 'User', border: true, type: :info, icon: 'fa-user' do
     row :address
   end
 end
-
+```
+```ruby
 panel 'project', collapse: true, type: :danger, icon: 'fa-bank' do
   attributes_table_for project do
     row :id
