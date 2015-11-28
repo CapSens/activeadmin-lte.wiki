@@ -112,6 +112,7 @@ end
 # collapse(true or false). Add collapse action in panel.
 # type is panel color. (:default, :danger, :info, :success, :warning)
 # icon is used in title. font-awesome font
+
 sidebar 'Actions', only: :show, border: true, collapse: true, type: :danger, icon: 'fa-star-o' do
     para project_sheet.pitch.try :html_safe
 end
@@ -124,6 +125,7 @@ end
 # collapse(true or false). Add collapse action in panel.
 # type is panel color. (:default, :danger, :info, :success, :warning)
 # icon is used in title. font-awesome font
+
 panel 'User', border: true, type: :info, icon: 'fa-user' do
   attributes_table_for user do
     row :id
