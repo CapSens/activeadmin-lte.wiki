@@ -9,12 +9,12 @@
 > Generate chart JS graphs is our pages.
 #### line chart
 ```ruby
-# labels is array contains all labels of graph
-# options is hash and contains graph #id, #width, #height
-# datasets is collection of dataset
-# dataset is objet you can use OpenStruct and attributes must be:
-# -label: Label of dataset
-# - data: collection of value. ex: [12, 124, 13, ...]
+# labels is a collections of graph label.
+# options is a hash and contains graph #id, #width, #height
+# datasets is a collection of dataset
+# dataset is a objet you can use OpenStruct and attributes must be:
+# - label: Label of dataset
+# - data:  Collection of value. ex: [12, 124, 13, ...]
 ```
 ```ruby
 div do
@@ -25,4 +25,11 @@ div do
   end
   chart_js_line_chart(labels: labels, datasets: datasets, options: options)
 end
+```
+
+## Timeline
+> Integrate timeline
+* #### timeline label
+```ruby
+timeline_label(text: I18n.l(Time.now, format: :short) , css_class: "bg-yellow")
 ```
