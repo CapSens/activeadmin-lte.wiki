@@ -29,21 +29,21 @@ end
 
 ### Timeline
 > Integrate timeline
-### timeline label
+#### timeline label
 ```ruby
 timeline_label(text: I18n.l(Time.now, format: :short) , css_class: "bg-yellow")
 ```
-### Time
+#### Time
 ```ruby
 timeline_time(time: I18n.l(activity.created_at, format: :short))
 ```
-### Header
+#### Header
 ```ruby
 # href is optional. Header contain a link. Href is a location
 # other_class is optional. It is a other css class to add in header
 timeline_header(text: activity.description.html_safe, href: '#', other_class: 'no-border')
 ```
-### Body
+#### Body
 ```ruby
 # href is optional. Header contain a link. Href is a location
 # other_class is optional. It is a other css class to add in header
@@ -51,5 +51,26 @@ timeline_header(text: activity.description.html_safe, href: '#', other_class: 'n
 timeline_body do 
   h4 'Hello !'
   span "I'm timeline body. :-)"
+end
+```
+
+#### Timeline global struture
+```ruby
+ul class: "timeline" do
+  text_node timeline_label(text: '27-Oct 15' , css_class: "bg-green")
+  Activity.recent(20).map do |activity|
+    li do
+      i class: "fa fa-lock bg-gray"
+      div class: "timeline-item" do
+        text_node timeline_time(time: I18n.l(activity.created_at, format: :short))
+        text_node timeline_header(text: activity.description.html_safe, href: '#')
+        text_node(timeline_body { activity.description.html_safe})
+      end
+      # footer is optional
+      div class: "timeline-footer" do
+        a 'footer link', class: "btn btn-primary btn-xs"
+      end
+    end
+  end
 end
 ```
