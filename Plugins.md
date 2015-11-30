@@ -1,7 +1,9 @@
 # Plugins
-> Helpers you can use to generate **plugins** in your pages. \
->To render result of helper in page, all **helpers** method should be imbriced in *Active Admin Arbre compenent* ( **para** or **div** or **text_node**) or **active admin DSL** method. \
-**Nb**: **text_node** don't take a block
+> Helpers you can use to generate **plugins** in your pages.
+
+> To render result of helper in page, all **helpers** method should be imbriced in *Active Admin Arbre compenent* ( **para** or **div** or **text_node**) or **active admin DSL** method.
+
+> **Nb**: **text_node** don't take a block
 
 ### Chart Js
 > Generate chart JS graphs is our pages.
