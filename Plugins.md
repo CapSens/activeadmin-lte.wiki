@@ -5,9 +5,9 @@
 
 > **Nb**: **text_node** don't take a block
 
-### Chart Js
+## Chart Js
 > Generate chart JS graphs is our pages.
-#### line chart
+### line chart
 ```ruby
 # labels is a collections of graph label.
 # options is a hash and contains graph #id, #width, #height
@@ -29,7 +29,7 @@ end
 
 ## Timeline
 > Integrate timeline
-* ### label
+### label
 ```ruby
 timeline_label(text: I18n.l(Time.now, format: :short) , css_class: "bg-yellow")
 ```
