@@ -53,7 +53,6 @@ timeline_body do
   span "I'm timeline body. :-)"
 end
 ```
-
 #### Timeline global struture
 ```ruby
 ul class: "timeline" do
