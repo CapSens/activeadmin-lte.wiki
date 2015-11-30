@@ -7,7 +7,7 @@
 
 ### Chart Js
 > Generate chart JS graphs is our pages.
-* #### line chart
+#### line chart
 ```ruby
 # labels is a collections of graph label.
 # options is a hash and contains graph #id, #width, #height
@@ -77,3 +77,4 @@ ul class: "timeline" do
   end
 end
 ```
+
