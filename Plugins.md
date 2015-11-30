@@ -41,6 +41,7 @@ timeline_time(time: I18n.l(activity.created_at, format: :short))
 ```ruby
 # href is optional. Header contain a link. Href is a location
 # other_class is optional. It is a other css class to add in header
+
 timeline_header(text: activity.description.html_safe, href: '#', other_class: 'no-border')
 ```
 #### Body
@@ -48,11 +49,13 @@ timeline_header(text: activity.description.html_safe, href: '#', other_class: 'n
 # href is optional. Header contain a link. Href is a location
 # other_class is optional. It is a other css class to add in header
 # You can put in block everyone you want.
+
 timeline_body do 
   h4 'Hello !'
   span "I'm timeline body. :-)"
 end
 ```
+
 #### Timeline global struture
 ```ruby
 ul class: "timeline" do
