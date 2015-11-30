@@ -29,7 +29,7 @@ end
 
 ## Timeline
 > Integrate timeline
-* #### timeline label
+* ### label
 ```ruby
 timeline_label(text: I18n.l(Time.now, format: :short) , css_class: "bg-yellow")
 ```
